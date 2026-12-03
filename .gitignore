@@ -1,0 +1,6 @@
+.sunrise/
+.sunrise-old/
+target/
+tests/out*/
+tools/scratch/
+__pycache__/

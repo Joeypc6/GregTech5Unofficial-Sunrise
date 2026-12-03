@@ -1,0 +1,9 @@
+GregTech 5 Unofficial for Sunrise is a port of GregTech 5 Unofficial (GTNewHorizons/GT5-Unofficial,
+https://github.com/GTNewHorizons/GT5-Unofficial, commit b1aee6fa1af8a483d02e84e1598cc5fe74faa0ba), licensed under the
+GNU Lesser General Public License v3.0 or later. This port is a modified version under the same licence (LICENSE, and
+COPYING.GPL-3.0 for the GPL-3.0 it builds on); its source is published with it. The Rust code is a rewrite for
+Sunrise's mod API; materials, prefixes and recipes are generated from GT5u's Java source by tools/.
+
+Not included: textures derived from Jimbno's UU-Tex pack (CC BY-NC-SA 3.0), anything under the `ic2` namespace, any
+IndustrialCraft 2 code or art (all rights reserved), any Railcraft code or art, StructureLib (GPL-3.0; the port has
+its own multiblock checker) and ModularUI (replaced by Sunrise screens).

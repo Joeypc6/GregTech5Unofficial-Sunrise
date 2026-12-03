@@ -1,0 +1,9 @@
+[package]
+name = "mod-gregtech"
+version = "0.1.0"
+edition = "2024"
+license = "LGPL-3.0-or-later"
+
+[dependencies]
+# The pinned SDK's API crate; .sunrise/sdk/api links to the base's API source (repin-main6527.sh).
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }

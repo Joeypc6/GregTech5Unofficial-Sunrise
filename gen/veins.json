@@ -1,0 +1,5849 @@
+{
+ "source": "GTNewHorizons/GT5-Unofficial @ b1aee6fa1a, api/enums/OreMixes.java + SmallOres.java (LGPL-3.0)",
+ "dimensions": {
+  "Overworld": {
+   "id": 0,
+   "ore_vein_chance": 100,
+   "respects_vein_heights": true,
+   "actual_height": 256
+  },
+  "Nether": {
+   "id": -1,
+   "ore_vein_chance": 100,
+   "respects_vein_heights": true,
+   "actual_height": 128
+  },
+  "The End": {
+   "id": 1,
+   "ore_vein_chance": 100,
+   "respects_vein_heights": false,
+   "actual_height": 256,
+   "main_island_chunk_radius_sq": 256
+  }
+ },
+ "settings": {
+  "oreveinAttempts": 64,
+  "oreveinMaxPlacementAttempts": 8,
+  "oreveinPlacerOres": true,
+  "oreveinPlacerOresMultiplier": 2,
+  "max_vein_size_chunks": 2
+ },
+ "veins": [
+  {
+   "id": "Naquadah",
+   "enabled": true,
+   "dims": [
+    "EndAsteroids",
+    "Maahes",
+    "Asteroids",
+    "BarnardE",
+    "BarnardF",
+    "Haumea",
+    "KuiperBelt",
+    "Mercury",
+    "Oberon",
+    "Pluto",
+    "Titan",
+    "VegaB",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.naquadah",
+   "min_y": 10,
+   "max_y": 90,
+   "weight": 30,
+   "density": 4,
+   "size": 32,
+   "primary": {
+    "material": "Naquadah",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Naquadah",
+    "gt": true
+   },
+   "between": {
+    "material": "Naquadah",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "NaquadahEnriched",
+    "gt": true
+   }
+  },
+  {
+   "id": "LigniteCoal",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "BarnardC"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.lignite",
+   "min_y": 80,
+   "max_y": 210,
+   "weight": 160,
+   "density": 7,
+   "size": 32,
+   "primary": {
+    "material": "Lignite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Lignite",
+    "gt": true
+   },
+   "between": {
+    "material": "Lignite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Coal",
+    "gt": true
+   }
+  },
+  {
+   "id": "Coal",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Twilight Forest"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     15,
+     40
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.coal",
+   "min_y": 30,
+   "max_y": 80,
+   "weight": 80,
+   "density": 5,
+   "size": 32,
+   "primary": {
+    "material": "Coal",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Coal",
+    "gt": true
+   },
+   "between": {
+    "material": "Coal",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Lignite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Magnetite",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Twilight Forest",
+    "Seth",
+    "BarnardE",
+    "Ceres",
+    "Deimos",
+    "Io",
+    "MakeMake",
+    "TcetiE"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     20,
+     32
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.magnetite",
+   "min_y": 60,
+   "max_y": 180,
+   "weight": 160,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "Magnetite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Magnetite",
+    "gt": true
+   },
+   "between": {
+    "material": "Iron",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "VanadiumMagnetite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Gold",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "The End",
+    "Twilight Forest",
+    "EndAsteroids",
+    "Seth",
+    "Asteroids",
+    "Mars",
+    "BarnardF",
+    "Callisto",
+    "Phobos",
+    "Pluto",
+    "TcetiE",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     15,
+     30
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gold",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 160,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "Magnetite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Magnetite",
+    "gt": true
+   },
+   "between": {
+    "material": "VanadiumMagnetite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Gold",
+    "gt": true
+   },
+   "localized_name": [
+    "Gold"
+   ]
+  },
+  {
+   "id": "Iron",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Nether",
+    "Twilight Forest",
+    "Mars",
+    "Callisto",
+    "Ceres",
+    "Ganymede",
+    "Mercury",
+    "Oberon",
+    "Pluto"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     5,
+     20
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.iron",
+   "min_y": 10,
+   "max_y": 40,
+   "weight": 120,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "BrownLimonite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "YellowLimonite",
+    "gt": true
+   },
+   "between": {
+    "material": "BandedIron",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Malachite",
+    "gt": true
+   },
+   "localized_name": [
+    "Iron"
+   ]
+  },
+  {
+   "id": "Cassiterite",
+   "enabled": true,
+   "dims": [
+    "EndAsteroids",
+    "MehenBelt",
+    "Seth",
+    "Moon",
+    "Io",
+    "Miranda",
+    "TcetiE",
+    "Venus",
+    "Overworld",
+    "The End",
+    "Twilight Forest"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     20,
+     32
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.cassiterite",
+   "min_y": 60,
+   "max_y": 220,
+   "weight": 50,
+   "density": 4,
+   "size": 24,
+   "primary": {
+    "material": "Tin",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Tin",
+    "gt": true
+   },
+   "between": {
+    "material": "Cassiterite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Tin",
+    "gt": true
+   },
+   "localized_name": [
+    "Cassiterite"
+   ]
+  },
+  {
+   "id": "Tetrahedrite",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "The End",
+    "EndAsteroids",
+    "Asteroids",
+    "Mars",
+    "CentauriBb",
+    "Deimos",
+    "Ganymede",
+    "KuiperBelt",
+    "Miranda",
+    "VegaB",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.tetrahedrite",
+   "min_y": 80,
+   "max_y": 120,
+   "weight": 70,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Tetrahedrite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Tetrahedrite",
+    "gt": true
+   },
+   "between": {
+    "material": "Copper",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Stibnite",
+    "gt": true
+   }
+  },
+  {
+   "id": "NetherQuartz",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "Neper",
+    "CentauriBb"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.netherquartz",
+   "min_y": 40,
+   "max_y": 80,
+   "weight": 80,
+   "density": 4,
+   "size": 24,
+   "primary": {
+    "material": "NetherQuartz",
+    "gt": true
+   },
+   "secondary": {
+    "material": "NetherQuartz",
+    "gt": true
+   },
+   "between": {
+    "material": "NetherQuartz",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Quartzite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Sulfur",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "Anubis",
+    "Mars",
+    "CentauriBb",
+    "Deimos",
+    "Io",
+    "Phobos",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.sulfur",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 100,
+   "density": 4,
+   "size": 24,
+   "primary": {
+    "material": "Sulfur",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Sulfur",
+    "gt": true
+   },
+   "between": {
+    "material": "Pyrite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Sphalerite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Copper",
+   "enabled": true,
+   "dims": [
+    "EndAsteroids",
+    "Moon",
+    "BarnardE",
+    "BarnardF",
+    "Callisto",
+    "Ceres",
+    "Enceladus",
+    "Proteus",
+    "Overworld",
+    "Nether",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.copper",
+   "min_y": 5,
+   "max_y": 60,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Chalcopyrite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Iron",
+    "gt": true
+   },
+   "between": {
+    "material": "Pyrite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Copper",
+    "gt": true
+   },
+   "localized_name": [
+    "Copper"
+   ]
+  },
+  {
+   "id": "Bauxite",
+   "enabled": true,
+   "dims": [
+    "Seth",
+    "Moon",
+    "Asteroids",
+    "Ganymede",
+    "Haumea",
+    "KuiperBelt",
+    "MakeMake",
+    "Mercury",
+    "Phobos",
+    "Pluto",
+    "Proteus",
+    "TcetiE",
+    "Titan"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.bauxite",
+   "min_y": 10,
+   "max_y": 80,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Bauxite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Ilmenite",
+    "gt": true
+   },
+   "between": {
+    "material": "Aluminium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Ilmenite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Salts",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Twilight Forest",
+    "Mars",
+    "BarnardC",
+    "TcetiE"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     25,
+     45
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.salts",
+   "min_y": 50,
+   "max_y": 70,
+   "weight": 50,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "RockSalt",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Salt",
+    "gt": true
+   },
+   "between": {
+    "material": "Lepidolite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Spodumene",
+    "gt": true
+   },
+   "localized_name": [
+    "Salt"
+   ]
+  },
+  {
+   "id": "Redstone",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Nether",
+    "Mars",
+    "BarnardF",
+    "CentauriBb",
+    "Ganymede",
+    "Mercury",
+    "Miranda",
+    "VegaB",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.redstone",
+   "min_y": 5,
+   "max_y": 40,
+   "weight": 60,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "Redstone",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Redstone",
+    "gt": true
+   },
+   "between": {
+    "material": "Ruby",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Cinnabar",
+    "gt": true
+   }
+  },
+  {
+   "id": "Soapstone",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Twilight Forest",
+    "Anubis",
+    "Maahes",
+    "Ceres"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     10,
+     25
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.soapstone",
+   "min_y": 20,
+   "max_y": 50,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Soapstone",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Talc",
+    "gt": true
+   },
+   "between": {
+    "material": "Glauconite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Pentlandite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Nickel",
+   "enabled": true,
+   "dims": [
+    "The End",
+    "Twilight Forest",
+    "EndAsteroids",
+    "MehenBelt",
+    "Mars",
+    "Deimos",
+    "KuiperBelt",
+    "Phobos",
+    "Titan",
+    "Triton",
+    "Venus"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     5,
+     20
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.nickel",
+   "min_y": 10,
+   "max_y": 40,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Garnierite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Nickel",
+    "gt": true
+   },
+   "between": {
+    "material": "Cobaltite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Pentlandite",
+    "gt": true
+   },
+   "localized_name": [
+    "Nickel"
+   ]
+  },
+  {
+   "id": "Platinum",
+   "enabled": true,
+   "dims": [
+    "EndAsteroids",
+    "Asteroids",
+    "Maahes",
+    "MehenBelt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.platinum",
+   "min_y": 40,
+   "max_y": 50,
+   "weight": 5,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Cooperite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Palladium",
+    "gt": true
+   },
+   "between": {
+    "material": "Platinum",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Iridium",
+    "gt": true
+   },
+   "localized_name": [
+    "Platinum"
+   ]
+  },
+  {
+   "id": "Pitchblende",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "BarnardF",
+    "CentauriBb",
+    "Haumea",
+    "Io",
+    "KuiperBelt",
+    "MakeMake",
+    "Oberon",
+    "Phobos",
+    "VegaB",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.pitchblende",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Pitchblende",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Pitchblende",
+    "gt": true
+   },
+   "between": {
+    "material": "Uraninite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Uraninite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Monazite",
+   "enabled": true,
+   "dims": [
+    "Seth",
+    "Moon",
+    "BarnardF",
+    "Callisto",
+    "Deimos",
+    "Enceladus",
+    "Haumea",
+    "Io",
+    "MakeMake",
+    "Titan",
+    "Triton",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.monazite",
+   "min_y": 20,
+   "max_y": 40,
+   "weight": 30,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Bastnasite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Bastnasite",
+    "gt": true
+   },
+   "between": {
+    "material": "Monazite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Neodymium",
+    "gt": true
+   },
+   "localized_name": [
+    "Monazite"
+   ]
+  },
+  {
+   "id": "Molybdenum",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "The End",
+    "Twilight Forest",
+    "EndAsteroids",
+    "Moon",
+    "BarnardE",
+    "Ceres",
+    "Mercury",
+    "Phobos",
+    "Pluto",
+    "Proteus",
+    "Titan"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     10,
+     25
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.molybdenum",
+   "min_y": 20,
+   "max_y": 50,
+   "weight": 5,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Wulfenite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Molybdenite",
+    "gt": true
+   },
+   "between": {
+    "material": "Molybdenum",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Powellite",
+    "gt": true
+   },
+   "localized_name": [
+    "Molybdenum"
+   ]
+  },
+  {
+   "id": "Tungstate",
+   "enabled": true,
+   "dims": [
+    "EndAsteroids",
+    "Asteroids",
+    "Mars",
+    "Callisto",
+    "Deimos",
+    "Enceladus",
+    "Ganymede",
+    "Haumea",
+    "KuiperBelt",
+    "MakeMake",
+    "Oberon",
+    "Pluto",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.tungstate",
+   "min_y": 20,
+   "max_y": 60,
+   "weight": 10,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Scheelite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Scheelite",
+    "gt": true
+   },
+   "between": {
+    "material": "Tungstate",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Lithium",
+    "gt": true
+   },
+   "localized_name": [
+    "Tungstate"
+   ]
+  },
+  {
+   "id": "Sapphire",
+   "enabled": true,
+   "dims": [
+    "Twilight Forest",
+    "Horus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.sapphire",
+   "min_y": 10,
+   "max_y": 25,
+   "weight": 60,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Almandine",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Pyrope",
+    "gt": true
+   },
+   "between": {
+    "material": "Sapphire",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "GreenSapphire",
+    "gt": true
+   },
+   "localized_name": [
+    "Sapphire"
+   ]
+  },
+  {
+   "id": "Manganese",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Nether",
+    "EndAsteroids",
+    "BarnardE",
+    "BarnardF",
+    "CentauriBb",
+    "Ceres",
+    "Io",
+    "Oberon",
+    "Titan",
+    "Triton"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.manganese",
+   "min_y": 20,
+   "max_y": 30,
+   "weight": 20,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Grossular",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Spessartine",
+    "gt": true
+   },
+   "between": {
+    "material": "Pyrolusite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Tantalite",
+    "gt": true
+   },
+   "localized_name": [
+    "Manganese"
+   ]
+  },
+  {
+   "id": "Quartz",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "Neper"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.quartz",
+   "min_y": 80,
+   "max_y": 120,
+   "weight": 20,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Quartzite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Barite",
+    "gt": true
+   },
+   "between": {
+    "material": "CertusQuartz",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "CertusQuartz",
+    "gt": true
+   }
+  },
+  {
+   "id": "Diamond",
+   "enabled": true,
+   "dims": [
+    "BarnardF",
+    "Ganymede",
+    "KuiperBelt",
+    "Mercury",
+    "Miranda",
+    "Phobos",
+    "Pluto",
+    "Proteus",
+    "Titan",
+    "Overworld",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.diamond",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 40,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "Graphite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Graphite",
+    "gt": true
+   },
+   "between": {
+    "material": "Diamond",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Coal",
+    "gt": true
+   },
+   "localized_name": [
+    "Diamond"
+   ]
+  },
+  {
+   "id": "Olivine",
+   "enabled": true,
+   "dims": [
+    "Twilight Forest",
+    "EndAsteroids",
+    "Anubis",
+    "MehenBelt",
+    "BarnardE",
+    "Ceres",
+    "Haumea",
+    "MakeMake"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.olivine",
+   "min_y": 10,
+   "max_y": 25,
+   "weight": 60,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Bentonite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Magnesite",
+    "gt": true
+   },
+   "between": {
+    "material": "Olivine",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Glauconite",
+    "gt": true
+   },
+   "localized_name": [
+    "Olivine"
+   ]
+  },
+  {
+   "id": "Apatite",
+   "enabled": true,
+   "dims": [
+    "TcetiE",
+    "Overworld",
+    "Twilight Forest"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     20,
+     30
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.apatite",
+   "min_y": 40,
+   "max_y": 60,
+   "weight": 60,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Apatite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Apatite",
+    "gt": true
+   },
+   "between": {
+    "material": "TricalciumPhosphate",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Pyrochlore",
+    "gt": true
+   }
+  },
+  {
+   "id": "Galena",
+   "enabled": true,
+   "dims": [
+    "Moon",
+    "Mars",
+    "Ganymede",
+    "Oberon",
+    "Triton",
+    "VegaB",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.galena",
+   "min_y": 5,
+   "max_y": 45,
+   "weight": 40,
+   "density": 4,
+   "size": 16,
+   "primary": {
+    "material": "Galena",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Galena",
+    "gt": true
+   },
+   "between": {
+    "material": "Silver",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Lead",
+    "gt": true
+   }
+  },
+  {
+   "id": "Lapis",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Twilight Forest",
+    "EndAsteroids",
+    "MehenBelt",
+    "Ceres",
+    "Deimos",
+    "Enceladus",
+    "VegaB"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     10,
+     25
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.lapis",
+   "min_y": 20,
+   "max_y": 50,
+   "weight": 40,
+   "density": 4,
+   "size": 16,
+   "primary": {
+    "material": "Lazurite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Sodalite",
+    "gt": true
+   },
+   "between": {
+    "material": "Lapis",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Calcite",
+    "gt": true
+   },
+   "localized_name": [
+    "Lapis"
+   ]
+  },
+  {
+   "id": "Beryllium",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "The End",
+    "EndAsteroids",
+    "Mars",
+    "BarnardF",
+    "CentauriBb",
+    "Ceres",
+    "Haumea",
+    "MakeMake",
+    "Pluto",
+    "Titan",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.beryllium",
+   "min_y": 5,
+   "max_y": 30,
+   "weight": 30,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Beryllium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Beryllium",
+    "gt": true
+   },
+   "between": {
+    "material": "Emerald",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Thorium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Uranium",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "BarnardE",
+    "Ceres",
+    "Deimos",
+    "Enceladus",
+    "Ganymede",
+    "Haumea",
+    "KuiperBelt",
+    "MakeMake",
+    "Phobos",
+    "Proteus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.uranium",
+   "min_y": 20,
+   "max_y": 30,
+   "weight": 20,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Uraninite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Uraninite",
+    "gt": true
+   },
+   "between": {
+    "material": "Uranium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Uranium",
+    "gt": true
+   },
+   "localized_name": [
+    "Uranium"
+   ]
+  },
+  {
+   "id": "OilSand",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "BarnardC",
+    "TcetiE"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.oilsand",
+   "min_y": 50,
+   "max_y": 80,
+   "weight": 40,
+   "density": 5,
+   "size": 16,
+   "primary": {
+    "material": "Oilsands",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Oilsands",
+    "gt": true
+   },
+   "between": {
+    "material": "Oilsands",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Oilsands",
+    "gt": true
+   }
+  },
+  {
+   "id": "Neutronium",
+   "enabled": true,
+   "dims": [
+    "Maahes",
+    "MehenBelt",
+    "BarnardE",
+    "BarnardF",
+    "Haumea",
+    "KuiperBelt",
+    "MakeMake",
+    "Pluto",
+    "Proteus",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.neutronium",
+   "min_y": 5,
+   "max_y": 30,
+   "weight": 10,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Neutronium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Adamantium",
+    "gt": true
+   },
+   "between": {
+    "material": "Naquadah",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Titanium",
+    "gt": true
+   }
+  },
+  {
+   "id": "AquaIgnis",
+   "enabled": true,
+   "dims": [
+    "Neper",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.aquaignis",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 16,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "InfusedWater",
+    "gt": true
+   },
+   "secondary": {
+    "material": "InfusedFire",
+    "gt": true
+   },
+   "between": {
+    "material": "Amber",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Cinnabar",
+    "gt": true
+   },
+   "localized_name": [
+    "InfusedFire",
+    "Amber"
+   ]
+  },
+  {
+   "id": "TerraAer",
+   "enabled": true,
+   "dims": [
+    "Neper",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.terraaer",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 16,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "InfusedEarth",
+    "gt": true
+   },
+   "secondary": {
+    "material": "InfusedAir",
+    "gt": true
+   },
+   "between": {
+    "material": "Amber",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Cinnabar",
+    "gt": true
+   },
+   "localized_name": [
+    "InfusedAir"
+   ]
+  },
+  {
+   "id": "PerditioOrdo",
+   "enabled": true,
+   "dims": [
+    "Twilight Forest",
+    "Neper"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.perditioordo",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 16,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "InfusedEntropy",
+    "gt": true
+   },
+   "secondary": {
+    "material": "InfusedOrder",
+    "gt": true
+   },
+   "between": {
+    "material": "Amber",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Cinnabar",
+    "gt": true
+   },
+   "localized_name": [
+    "InfusedOrder"
+   ]
+  },
+  {
+   "id": "CopperTin",
+   "enabled": true,
+   "dims": [
+    "Overworld"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.coppertin",
+   "min_y": 80,
+   "max_y": 200,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Chalcopyrite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Vermiculite",
+    "gt": true
+   },
+   "between": {
+    "material": "Cassiterite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Alunite",
+    "gt": true
+   },
+   "localized_name": [
+    "Vermiculite"
+   ]
+  },
+  {
+   "id": "TitaniumChrome",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Moon",
+    "Asteroids",
+    "Callisto",
+    "Ganymede",
+    "Mercury",
+    "Miranda",
+    "Pluto",
+    "Proteus",
+    "TcetiE",
+    "Titan"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.titaniumchrome",
+   "min_y": 10,
+   "max_y": 70,
+   "weight": 16,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Ilmenite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Chromite",
+    "gt": true
+   },
+   "between": {
+    "material": "Uvarovite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Perlite",
+    "gt": true
+   }
+  },
+  {
+   "id": "MineralSand",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Anubis",
+    "Maahes",
+    "BarnardC",
+    "DimensionDef.Europa"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.mineralsand",
+   "min_y": 50,
+   "max_y": 60,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "BasalticMineralSand",
+    "gt": true
+   },
+   "secondary": {
+    "material": "GraniticMineralSand",
+    "gt": true
+   },
+   "between": {
+    "material": "FullersEarth",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Gypsum",
+    "gt": true
+   }
+  },
+  {
+   "id": "GarnetTin",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "CentauriBb",
+    "DimensionDef.Europa"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.garnettin",
+   "min_y": 50,
+   "max_y": 60,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "CassiteriteSand",
+    "gt": true
+   },
+   "secondary": {
+    "material": "GarnetSand",
+    "gt": true
+   },
+   "between": {
+    "material": "Asbestos",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Diatomite",
+    "gt": true
+   },
+   "localized_name": [
+    "Tin"
+   ]
+  },
+  {
+   "id": "KaoliniteZeolite",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Neper",
+    "TcetiE"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.kaolinitezeolite",
+   "min_y": 50,
+   "max_y": 70,
+   "weight": 60,
+   "density": 4,
+   "size": 16,
+   "primary": {
+    "material": "Kaolinite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Zeolite",
+    "gt": true
+   },
+   "between": {
+    "material": "FullersEarth",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "GlauconiteSand",
+    "gt": true
+   }
+  },
+  {
+   "id": "Mica",
+   "enabled": true,
+   "dims": [
+    "Anubis",
+    "Neper",
+    "BarnardC",
+    "Overworld"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.mica",
+   "min_y": 20,
+   "max_y": 40,
+   "weight": 20,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Kyanite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Mica",
+    "gt": true
+   },
+   "between": {
+    "material": "Cassiterite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Pollucite",
+    "gt": true
+   },
+   "localized_name": [
+    "Mica"
+   ]
+  },
+  {
+   "id": "Dolomite",
+   "enabled": true,
+   "dims": [
+    "Overworld",
+    "Anubis",
+    "Neper"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.dolomite",
+   "min_y": 150,
+   "max_y": 200,
+   "weight": 40,
+   "density": 4,
+   "size": 24,
+   "primary": {
+    "material": "Dolomite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Wollastonite",
+    "gt": true
+   },
+   "between": {
+    "material": "Trona",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Andradite",
+    "gt": true
+   }
+  },
+  {
+   "id": "PlatinumChrome",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "MehenBelt",
+    "Seth",
+    "Callisto",
+    "Ceres",
+    "Ganymede",
+    "Io",
+    "KuiperBelt",
+    "Mercury",
+    "Oberon",
+    "Pluto"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.platinumchrome",
+   "min_y": 5,
+   "max_y": 30,
+   "weight": 10,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Platinum",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Chrome",
+    "gt": true
+   },
+   "between": {
+    "material": "Cooperite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Palladium",
+    "gt": true
+   },
+   "localized_name": [
+    "Palladium"
+   ]
+  },
+  {
+   "id": "IridiumMytryl",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Seth",
+    "Enceladus",
+    "Io",
+    "KuiperBelt",
+    "Mercury",
+    "Miranda",
+    "Titan",
+    "Triton",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.iridiummytryl",
+   "min_y": 15,
+   "max_y": 40,
+   "weight": 10,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Nickel",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Iridium",
+    "gt": true
+   },
+   "between": {
+    "material": "Palladium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Mithril",
+    "gt": true
+   },
+   "localized_name": [
+    "Iridium"
+   ]
+  },
+  {
+   "id": "Osmium",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Seth",
+    "BarnardC",
+    "Enceladus",
+    "KuiperBelt",
+    "Miranda",
+    "Oberon",
+    "Pluto",
+    "Proteus",
+    "Titan"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.osmium",
+   "min_y": 5,
+   "max_y": 30,
+   "weight": 10,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Nickel",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Osmium",
+    "gt": true
+   },
+   "between": {
+    "material": "Iridium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Nickel",
+    "gt": true
+   },
+   "localized_name": [
+    "Osmium"
+   ]
+  },
+  {
+   "id": "SaltPeterElectrotine",
+   "enabled": true,
+   "dims": [
+    "Nether",
+    "CentauriBb",
+    "Ceres"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.saltpeterelectrotine",
+   "min_y": 5,
+   "max_y": 45,
+   "weight": 40,
+   "density": 3,
+   "size": 16,
+   "primary": {
+    "material": "Saltpeter",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Diatomite",
+    "gt": true
+   },
+   "between": {
+    "material": "Electrotine",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Alunite",
+    "gt": true
+   },
+   "localized_name": [
+    "Electrotine"
+   ]
+  },
+  {
+   "id": "Desh",
+   "enabled": true,
+   "dims": [
+    "Anubis",
+    "Mars",
+    "Miranda"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.desh",
+   "min_y": 5,
+   "max_y": 40,
+   "weight": 30,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Desh",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Desh",
+    "gt": true
+   },
+   "between": {
+    "material": "Scheelite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Tungstate",
+    "gt": true
+   }
+  },
+  {
+   "id": "Draconium",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Seth",
+    "Deimos",
+    "Mercury",
+    "Miranda",
+    "Phobos"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.draconium",
+   "min_y": 20,
+   "max_y": 40,
+   "weight": 40,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "Draconium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Electrotine",
+    "gt": true
+   },
+   "between": {
+    "material": "Jade",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Vinteum",
+    "gt": true
+   }
+  },
+  {
+   "id": "Quantium",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Maahes",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.quantium",
+   "min_y": 5,
+   "max_y": 25,
+   "weight": 30,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Quantium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Amethyst",
+    "gt": true
+   },
+   "between": {
+    "material": "Rutile",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Ardite",
+    "gt": true
+   }
+  },
+  {
+   "id": "CallistoIce",
+   "enabled": true,
+   "dims": [
+    "Anubis",
+    "Maahes",
+    "Callisto"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.callistoice",
+   "min_y": 40,
+   "max_y": 60,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "CallistoIce",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Topaz",
+    "gt": true
+   },
+   "between": {
+    "material": "BlueTopaz",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Alduorite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Mytryl",
+   "enabled": true,
+   "dims": [
+    "Anubis",
+    "Horus",
+    "Io"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.mytryl",
+   "min_y": 10,
+   "max_y": 30,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Mytryl",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Jasper",
+    "gt": true
+   },
+   "between": {
+    "material": "Ceruclase",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Vulcanite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Ledox",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Enceladus",
+    "DimensionDef.Europa"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ledox",
+   "min_y": 55,
+   "max_y": 65,
+   "weight": 30,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "Ledox",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Opal",
+    "gt": true
+   },
+   "between": {
+    "material": "Orikalkum",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Rubracium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Oriharukon",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Deimos",
+    "Phobos"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.oriharukon",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Oriharukon",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Tanzanite",
+    "gt": true
+   },
+   "between": {
+    "material": "Vyroxeres",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Mirabilite",
+    "gt": true
+   }
+  },
+  {
+   "id": "BlackPlutonium",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "BarnardC",
+    "CentauriBb",
+    "MakeMake",
+    "Pluto",
+    "TcetiE"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.blackplutonium",
+   "min_y": 5,
+   "max_y": 25,
+   "weight": 40,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "BlackPlutonium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "GarnetRed",
+    "gt": true
+   },
+   "between": {
+    "material": "GarnetYellow",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Borax",
+    "gt": true
+   }
+  },
+  {
+   "id": "InfusedGold",
+   "enabled": true,
+   "dims": [
+    "BarnardE",
+    "Haumea",
+    "Io",
+    "Proteus",
+    "Titan",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.infusedgold",
+   "min_y": 15,
+   "max_y": 40,
+   "weight": 30,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Gold",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Gold",
+    "gt": true
+   },
+   "between": {
+    "material": "InfusedGold",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Platinum",
+    "gt": true
+   },
+   "localized_name": [
+    "InfusedGold"
+   ]
+  },
+  {
+   "id": "Niobium",
+   "enabled": true,
+   "dims": [
+    "BarnardF",
+    "MakeMake",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.niobium",
+   "min_y": 5,
+   "max_y": 30,
+   "weight": 60,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "Niobium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Yttrium",
+    "gt": true
+   },
+   "between": {
+    "material": "Gallium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Gallium",
+    "gt": true
+   }
+  },
+  {
+   "id": "TungstenIrons",
+   "enabled": true,
+   "dims": [
+    "Neper",
+    "BarnardC",
+    "BarnardE",
+    "BarnardF",
+    "Oberon",
+    "Pluto",
+    "Proteus",
+    "Triton"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.tungstenirons",
+   "min_y": 5,
+   "max_y": 25,
+   "weight": 16,
+   "density": 2,
+   "size": 30,
+   "primary": {
+    "material": "Tungsten",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Silicon",
+    "gt": true
+   },
+   "between": {
+    "material": "DeepIron",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "ShadowIron",
+    "gt": true
+   }
+  },
+  {
+   "id": "UraniumGTNH",
+   "enabled": true,
+   "dims": [
+    "BarnardE",
+    "BarnardF",
+    "Haumea",
+    "Pluto",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.uraniumgtnh",
+   "min_y": 10,
+   "max_y": 30,
+   "weight": 60,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "Thorium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Uranium",
+    "gt": true
+   },
+   "between": {
+    "material": "Plutonium241",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Uranium235",
+    "gt": true
+   }
+  },
+  {
+   "id": "VanadiumGold",
+   "enabled": true,
+   "dims": [
+    "Maahes",
+    "BarnardF",
+    "Enceladus",
+    "MakeMake",
+    "Proteus",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.vanadiumgold",
+   "min_y": 10,
+   "max_y": 50,
+   "weight": 60,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "Vanadium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Magnetite",
+    "gt": true
+   },
+   "between": {
+    "material": "Gold",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Chrome",
+    "gt": true
+   }
+  },
+  {
+   "id": "NetherStar",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "BarnardE",
+    "Haumea",
+    "TcetiE",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.netherstar",
+   "min_y": 20,
+   "max_y": 60,
+   "weight": 60,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "GarnetSand",
+    "gt": true
+   },
+   "secondary": {
+    "material": "NetherStar",
+    "gt": true
+   },
+   "between": {
+    "material": "GarnetRed",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "GarnetYellow",
+    "gt": true
+   },
+   "localized_name": [
+    "NetherStar"
+   ]
+  },
+  {
+   "id": "Garnet",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "BarnardF",
+    "MakeMake",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.garnet",
+   "min_y": 10,
+   "max_y": 30,
+   "weight": 40,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "GarnetRed",
+    "gt": true
+   },
+   "secondary": {
+    "material": "GarnetYellow",
+    "gt": true
+   },
+   "between": {
+    "material": "Chrysotile",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Realgar",
+    "gt": true
+   }
+  },
+  {
+   "id": "RareEarth",
+   "enabled": true,
+   "dims": [
+    "BarnardE",
+    "BarnardF",
+    "CentauriBb",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.rareearth",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 40,
+   "density": 2,
+   "size": 24,
+   "primary": {
+    "material": "Cadmium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Caesium",
+    "gt": true
+   },
+   "between": {
+    "material": "Lanthanum",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Cerium",
+    "gt": true
+   },
+   "localized_name": [
+    "RareEarth"
+   ]
+  },
+  {
+   "id": "RichNuclear",
+   "enabled": true,
+   "dims": [
+    "Callisto",
+    "Ceres",
+    "Ganymede",
+    "Io"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.richnuclear",
+   "min_y": 5,
+   "max_y": 40,
+   "weight": 5,
+   "density": 2,
+   "size": 8,
+   "primary": {
+    "material": "Uranium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Plutonium",
+    "gt": true
+   },
+   "between": {
+    "material": "Thorium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Thorium",
+    "gt": true
+   },
+   "localized_name": [
+    "Plutonium"
+   ]
+  },
+  {
+   "id": "HeavyPentele",
+   "enabled": true,
+   "dims": [
+    "Neper",
+    "Mars",
+    "BarnardC",
+    "Mercury",
+    "Phobos",
+    "Titan",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.heavypentele",
+   "min_y": 40,
+   "max_y": 60,
+   "weight": 60,
+   "density": 5,
+   "size": 32,
+   "primary": {
+    "material": "Arsenic",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Bismuth",
+    "gt": true
+   },
+   "between": {
+    "material": "Antimony",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Antimony",
+    "gt": true
+   }
+  },
+  {
+   "id": "Europa",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "DimensionDef.Europa",
+    "TcetiE"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.europa",
+   "min_y": 55,
+   "max_y": 65,
+   "weight": 110,
+   "density": 4,
+   "size": 24,
+   "primary": {
+    "material": "Magnesite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "BandedIron",
+    "gt": true
+   },
+   "between": {
+    "material": "Sulfur",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Opal",
+    "gt": true
+   }
+  },
+  {
+   "id": "EuropaCore",
+   "enabled": true,
+   "dims": [
+    "Maahes",
+    "DimensionDef.Europa",
+    "TcetiE"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.europacore",
+   "min_y": 5,
+   "max_y": 15,
+   "weight": 5,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Chrome",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Tungstate",
+    "gt": true
+   },
+   "between": {
+    "material": "Molybdenum",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Manganese",
+    "gt": true
+   }
+  },
+  {
+   "id": "SecondLanthanid",
+   "enabled": true,
+   "dims": [
+    "Seth",
+    "BarnardC",
+    "CentauriBb"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.secondlanthanid",
+   "min_y": 10,
+   "max_y": 40,
+   "weight": 10,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Samarium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Neodymium",
+    "gt": true
+   },
+   "between": {
+    "material": "Tartarite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Tartarite",
+    "gt": true
+   }
+  },
+  {
+   "id": "QuartzSpace",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Moon",
+    "Mars",
+    "CentauriBb",
+    "Io",
+    "Phobos",
+    "Proteus",
+    "TcetiE",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.quartzspace",
+   "min_y": 40,
+   "max_y": 80,
+   "weight": 20,
+   "density": 3,
+   "size": 16,
+   "primary": {
+    "material": "Quartzite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Barite",
+    "gt": true
+   },
+   "between": {
+    "material": "CertusQuartz",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "CertusQuartz",
+    "gt": true
+   },
+   "localized_name": [
+    "Quartz"
+   ]
+  },
+  {
+   "id": "Rutile",
+   "enabled": true,
+   "dims": [
+    "Anubis",
+    "Titan",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.rutile",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 8,
+   "density": 4,
+   "size": 12,
+   "primary": {
+    "material": "Rutile",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Titanium",
+    "gt": true
+   },
+   "between": {
+    "material": "Bauxite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "MeteoricIron",
+    "gt": true
+   }
+  },
+  {
+   "id": "TFGalena",
+   "enabled": true,
+   "dims": [
+    "Twilight Forest",
+    "Anubis",
+    "Maahes"
+   ],
+   "height_overrides": {
+    "Twilight Forest": [
+     5,
+     30
+    ]
+   },
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.tfgalena",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 40,
+   "density": 4,
+   "size": 16,
+   "primary": {
+    "material": "Galena",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Silver",
+    "gt": true
+   },
+   "between": {
+    "material": "Lead",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Cryolite",
+    "gt": true
+   },
+   "localized_name": [
+    "Cryolite"
+   ]
+  },
+  {
+   "id": "LuVTantalite",
+   "enabled": true,
+   "dims": [
+    "Io",
+    "Miranda"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.luvtantalite",
+   "min_y": 20,
+   "max_y": 30,
+   "weight": 10,
+   "density": 4,
+   "size": 16,
+   "primary": {
+    "material": "Pyrolusite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Apatite",
+    "gt": true
+   },
+   "between": {
+    "material": "Tantalite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Pyrochlore",
+    "gt": true
+   }
+  },
+  {
+   "id": "CertusQuartz",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Neper"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.certusquartz",
+   "min_y": 40,
+   "max_y": 80,
+   "weight": 60,
+   "density": 5,
+   "size": 32,
+   "primary": {
+    "material": "CertusQuartz",
+    "gt": true
+   },
+   "secondary": {
+    "material": "CertusQuartz",
+    "gt": true
+   },
+   "between": {
+    "material": "CertusQuartzCharged",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "QuartzSand",
+    "gt": true
+   }
+  },
+  {
+   "id": "InfinityCatalyst",
+   "enabled": true,
+   "dims": [
+    "Anubis"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.infinitycatalyst",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 15,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Neutronium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Adamantium",
+    "gt": true
+   },
+   "between": {
+    "material": "InfinityCatalyst",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Bedrockium",
+    "gt": true
+   },
+   "localized_name": [
+    "InfinityCatalyst"
+   ]
+  },
+  {
+   "id": "CosmicNeutronium",
+   "enabled": true,
+   "dims": [
+    "Horus"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.cosmicneutronium",
+   "min_y": 5,
+   "max_y": 20,
+   "weight": 15,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Neutronium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "CosmicNeutronium",
+    "gt": true
+   },
+   "between": {
+    "material": "BlackPlutonium",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Bedrockium",
+    "gt": true
+   },
+   "localized_name": [
+    "CosmicNeutronium"
+   ]
+  },
+  {
+   "id": "Dilithium",
+   "enabled": true,
+   "dims": [
+    "Neper"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.dilithium",
+   "min_y": 30,
+   "max_y": 100,
+   "weight": 30,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "Dilithium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Dilithium",
+    "gt": true
+   },
+   "between": {
+    "material": "MysteriousCrystal",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Vinteum",
+    "gt": true
+   }
+  },
+  {
+   "id": "Naquadria",
+   "enabled": true,
+   "dims": [
+    "Maahes"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.naquadria",
+   "min_y": 10,
+   "max_y": 90,
+   "weight": 40,
+   "density": 4,
+   "size": 24,
+   "primary": {
+    "material": "Naquadah",
+    "gt": true
+   },
+   "secondary": {
+    "material": "NaquadahEnriched",
+    "gt": true
+   },
+   "between": {
+    "material": "Naquadria",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Trinium",
+    "gt": true
+   },
+   "localized_name": [
+    "Naquadria"
+   ]
+  },
+  {
+   "id": "AwakenedDraconium",
+   "enabled": true,
+   "dims": [
+    "MehenBelt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.awakeneddraconium",
+   "min_y": 20,
+   "max_y": 40,
+   "weight": 20,
+   "density": 3,
+   "size": 16,
+   "primary": {
+    "material": "Draconium",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Draconium",
+    "gt": true
+   },
+   "between": {
+    "material": "DraconiumAwakened",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "NetherStar",
+    "gt": true
+   },
+   "localized_name": [
+    "DraconiumAwakened"
+   ]
+  },
+  {
+   "id": "Tengam",
+   "enabled": true,
+   "dims": [
+    "Seth"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.tengam",
+   "min_y": 30,
+   "max_y": 180,
+   "weight": 80,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "TengamRaw",
+    "gt": true
+   },
+   "secondary": {
+    "material": "TengamRaw",
+    "gt": true
+   },
+   "between": {
+    "material": "Electrotine",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Samarium",
+    "gt": true
+   }
+  },
+  {
+   "id": "NitrogenIce",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Kuiper Belt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Ice"
+   ],
+   "name": "ore.mix.nitrogenice",
+   "min_y": 30,
+   "max_y": 180,
+   "weight": 80,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Nitrogen",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Ammonia",
+    "gt": true
+   },
+   "between": {
+    "material": "Hydrogen",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Hydrogen",
+    "gt": true
+   }
+  },
+  {
+   "id": "HydrocarbonIce",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Kuiper Belt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Ice"
+   ],
+   "name": "ore.mix.hydrocarbonice",
+   "min_y": 30,
+   "max_y": 180,
+   "weight": 40,
+   "density": 2,
+   "size": 12,
+   "primary": {
+    "material": "Methane",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Hydrogen",
+    "gt": true
+   },
+   "between": {
+    "material": "Carbon",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Carbon",
+    "gt": true
+   }
+  },
+  {
+   "id": "CarbonIce",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Kuiper Belt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Ice"
+   ],
+   "name": "ore.mix.carbonice",
+   "min_y": 30,
+   "max_y": 180,
+   "weight": 40,
+   "density": 2,
+   "size": 12,
+   "primary": {
+    "material": "CarbonDioxide",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Oxygen",
+    "gt": true
+   },
+   "between": {
+    "material": "Carbon",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Carbon",
+    "gt": true
+   }
+  },
+  {
+   "id": "HHOIce",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Kuiper Belt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Ice"
+   ],
+   "name": "ore.mix.hhoice",
+   "min_y": 30,
+   "max_y": 180,
+   "weight": 80,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "Oxygen",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Hydrogen",
+    "gt": true
+   },
+   "between": {
+    "material": "Oxygen",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Hydrogen",
+    "gt": true
+   }
+  },
+  {
+   "id": "SulfurIce",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Kuiper Belt"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Ice"
+   ],
+   "name": "ore.mix.sulfurice",
+   "min_y": 30,
+   "max_y": 180,
+   "weight": 20,
+   "density": 2,
+   "size": 8,
+   "primary": {
+    "material": "SulfurDioxide",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Oxygen",
+    "gt": true
+   },
+   "between": {
+    "material": "Sulfur",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Oxygen",
+    "gt": true
+   }
+  },
+  {
+   "id": "GTPP0",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp0",
+   "min_y": 20,
+   "max_y": 40,
+   "weight": 1,
+   "density": 1,
+   "size": 128,
+   "primary": {
+    "material": "Iron",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Iron",
+    "gt": true
+   },
+   "between": {
+    "material": "Iron",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Iron",
+    "gt": true
+   }
+  },
+  {
+   "id": "GTPP1",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp1",
+   "min_y": 0,
+   "max_y": 60,
+   "weight": 30,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "MaterialsOres.AGARDITE_CD",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.AGARDITE_LA",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.DEMICHELEITE_BR",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.IRARSITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP2",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp2",
+   "min_y": 0,
+   "max_y": 60,
+   "weight": 30,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "MaterialsOres.AGARDITE_ND",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.AGARDITE_Y",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.KASHINITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.CERITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP3",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp3",
+   "min_y": 0,
+   "max_y": 60,
+   "weight": 30,
+   "density": 3,
+   "size": 32,
+   "primary": {
+    "material": "MaterialsOres.CERITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.NICHROMITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.XENOTIME",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.HIBONITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP4",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp4",
+   "min_y": 0,
+   "max_y": 60,
+   "weight": 40,
+   "density": 3,
+   "size": 32,
+   "primary": {
+    "material": "MaterialsOres.GEIKIELITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.CRYOLITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.GADOLINITE_CE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.AGARDITE_ND",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP5",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp5",
+   "min_y": 15,
+   "max_y": 58,
+   "weight": 20,
+   "density": 2,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsOres.HIBONITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.YTTRIALITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.ZIRCONILITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.CERITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP6",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp6",
+   "min_y": 0,
+   "max_y": 40,
+   "weight": 20,
+   "density": 2,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsOres.XENOTIME",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.ZIRKELITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.CROCROITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.IRARSITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP7",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp7",
+   "min_y": 20,
+   "max_y": 58,
+   "weight": 20,
+   "density": 2,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsOres.HONEAITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.MIESSIITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.SAMARSKITE_Y",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.SAMARSKITE_YB",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP8",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp8",
+   "min_y": 0,
+   "max_y": 40,
+   "weight": 20,
+   "density": 2,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsOres.TITANITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.ZIMBABWEITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.ZIRCON",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.FLORENCITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP9",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp9",
+   "min_y": 10,
+   "max_y": 30,
+   "weight": 20,
+   "density": 1,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsOres.LANTHANITE_CE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsFluorides.FLUORITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.LAFOSSAITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.FLORENCITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP10",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp10",
+   "min_y": 20,
+   "max_y": 50,
+   "weight": 20,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "MaterialsOres.GEIKIELITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.YTTROCERITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.LANTHANITE_LA",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.RADIOBARITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP11",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp11",
+   "min_y": 18,
+   "max_y": 58,
+   "weight": 20,
+   "density": 1,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsFluorides.FLUORITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.KASHINITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.ZIRCON",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.CRYOLITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP12",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp12",
+   "min_y": 22,
+   "max_y": 58,
+   "weight": 20,
+   "density": 3,
+   "size": 32,
+   "primary": {
+    "material": "MaterialsOres.CERITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.ALBURNITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.MIESSIITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.HIBONITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP13",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp13",
+   "min_y": 5,
+   "max_y": 15,
+   "weight": 5,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "MaterialsOres.CRYOLITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.RADIOBARITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.HONEAITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.FLORENCITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP14",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp14",
+   "min_y": 10,
+   "max_y": 20,
+   "weight": 8,
+   "density": 2,
+   "size": 16,
+   "primary": {
+    "material": "MaterialsOres.DEMICHELEITE_BR",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.PERROUDITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.IRARSITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.RADIOBARITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP15",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp15",
+   "min_y": 5,
+   "max_y": 25,
+   "weight": 5,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "MaterialsOres.FLUORCAPHITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.LAFOSSAITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.GADOLINITE_CE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.GADOLINITE_Y",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP16",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp16",
+   "min_y": 0,
+   "max_y": 25,
+   "weight": 4,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "MaterialsOres.YTTROCERITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.LEPERSONNITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.LAUTARITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsFluorides.FLUORITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP17",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp17",
+   "min_y": 10,
+   "max_y": 35,
+   "weight": 4,
+   "density": 1,
+   "size": 32,
+   "primary": {
+    "material": "MaterialsOres.FLORENCITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.LAUTARITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.SAMARSKITE_YB",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.POLYCRASE",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP18",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp18",
+   "min_y": 15,
+   "max_y": 40,
+   "weight": 4,
+   "density": 1,
+   "size": 48,
+   "primary": {
+    "material": "MaterialsOres.GADOLINITE_CE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsOres.GADOLINITE_Y",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsOres.AGARDITE_LA",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsOres.AGARDITE_CD",
+    "gt": false
+   }
+  },
+  {
+   "id": "GTPP19",
+   "enabled": true,
+   "dims": [
+    "Everglades"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.gtpp19",
+   "min_y": 0,
+   "max_y": 20,
+   "weight": 4,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "MaterialsElements.STANDALONE.RUNITE",
+    "gt": false
+   },
+   "secondary": {
+    "material": "MaterialsElements.STANDALONE.RUNITE",
+    "gt": false
+   },
+   "between": {
+    "material": "MaterialsElements.STANDALONE.RUNITE",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "MaterialsElements.STANDALONE.RUNITE",
+    "gt": false
+   }
+  },
+  {
+   "id": "Thorianit",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.Thorianit",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 17,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "WerkstoffLoader.Thorianit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "Uraninite",
+    "gt": true
+   },
+   "between": {
+    "material": "Lepidolite",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Spodumene",
+    "gt": true
+   }
+  },
+  {
+   "id": "RossCarbon",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.carbon",
+   "min_y": 5,
+   "max_y": 25,
+   "weight": 5,
+   "density": 4,
+   "size": 12,
+   "primary": {
+    "material": "Graphite",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Diamond",
+    "gt": true
+   },
+   "between": {
+    "material": "Coal",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "Graphite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Bismuth",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.bismuth",
+   "min_y": 5,
+   "max_y": 80,
+   "weight": 30,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "WerkstoffLoader.Bismuthinit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "Stibnite",
+    "gt": true
+   },
+   "between": {
+    "material": "Bismuth",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.Bismutite",
+    "gt": false
+   }
+  },
+  {
+   "id": "TurmalinAlkali",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.TurmalinAlkali",
+   "min_y": 5,
+   "max_y": 80,
+   "weight": 15,
+   "density": 4,
+   "size": 48,
+   "primary": {
+    "material": "WerkstoffLoader.Olenit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.FluorBuergerit",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.ChromoAluminoPovondrait",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.VanadioOxyDravit",
+    "gt": false
+   }
+  },
+  {
+   "id": "Roquesit",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.Roquesit",
+   "min_y": 30,
+   "max_y": 50,
+   "weight": 3,
+   "density": 1,
+   "size": 12,
+   "primary": {
+    "material": "WerkstoffLoader.Arsenopyrite",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Ferberite",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.Loellingit",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.Roquesit",
+    "gt": false
+   }
+  },
+  {
+   "id": "RossTungstate",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.Tungstate",
+   "min_y": 5,
+   "max_y": 40,
+   "weight": 10,
+   "density": 4,
+   "size": 14,
+   "primary": {
+    "material": "WerkstoffLoader.Ferberite",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Huebnerit",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.Loellingit",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "Scheelite",
+    "gt": true
+   }
+  },
+  {
+   "id": "CopperSulfits",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.CopperSulfits",
+   "min_y": 40,
+   "max_y": 70,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "WerkstoffLoader.Djurleit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Bornite",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.Wittichenit",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "Tetrahedrite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Forsterit",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.Forsterit",
+   "min_y": 20,
+   "max_y": 90,
+   "weight": 50,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "WerkstoffLoader.Forsterit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Fayalit",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.DescloiziteCUVO4",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.DescloiziteZNVO4",
+    "gt": false
+   }
+  },
+  {
+   "id": "Hedenbergit",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.Hedenbergit",
+   "min_y": 20,
+   "max_y": 90,
+   "weight": 50,
+   "density": 2,
+   "size": 32,
+   "primary": {
+    "material": "WerkstoffLoader.Hedenbergit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Fayalit",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.DescloiziteCUVO4",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.DescloiziteZNVO4",
+    "gt": false
+   }
+  },
+  {
+   "id": "RedZircon",
+   "enabled": true,
+   "dims": [
+    "Ross128b"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128.RedZircon",
+   "min_y": 10,
+   "max_y": 80,
+   "weight": 40,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "WerkstoffLoader.Fayalit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.FuchsitAL",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.RedZircon",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.FuchsitCR",
+    "gt": false
+   }
+  },
+  {
+   "id": "Tiberium",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.tib",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 6,
+   "density": 1,
+   "size": 16,
+   "primary": {
+    "material": "WerkstoffLoader.Tiberium",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Tiberium",
+    "gt": false
+   },
+   "between": {
+    "material": "NaquadahEnriched",
+    "gt": true
+   },
+   "sporadic": {
+    "material": "NaquadahEnriched",
+    "gt": true
+   }
+  },
+  {
+   "id": "Ross128baTungstate",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.Tungstate",
+   "min_y": 5,
+   "max_y": 40,
+   "weight": 60,
+   "density": 4,
+   "size": 14,
+   "primary": {
+    "material": "WerkstoffLoader.Ferberite",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Huebnerit",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.Loellingit",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "Scheelite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Bart",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.bart",
+   "min_y": 30,
+   "max_y": 60,
+   "weight": 1,
+   "density": 1,
+   "size": 1,
+   "primary": {
+    "material": "WerkstoffLoader.BArTiMaEuSNeK",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.BArTiMaEuSNeK",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.BArTiMaEuSNeK",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.BArTiMaEuSNeK",
+    "gt": false
+   }
+  },
+  {
+   "id": "Ross128baTurmalinAlkali",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.TurmalinAlkali",
+   "min_y": 5,
+   "max_y": 80,
+   "weight": 60,
+   "density": 4,
+   "size": 48,
+   "primary": {
+    "material": "WerkstoffLoader.Olenit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.FluorBuergerit",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.ChromoAluminoPovondrait",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.VanadioOxyDravit",
+    "gt": false
+   }
+  },
+  {
+   "id": "Ross128baAmethyst",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.Amethyst",
+   "min_y": 5,
+   "max_y": 80,
+   "weight": 35,
+   "density": 2,
+   "size": 8,
+   "primary": {
+    "material": "Amethyst",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Olivine",
+    "gt": true
+   },
+   "between": {
+    "material": "WerkstoffLoader.Prasiolite",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.Hedenbergit",
+    "gt": false
+   }
+  },
+  {
+   "id": "Ross128baCopperSulfits",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.CopperSulfits",
+   "min_y": 40,
+   "max_y": 70,
+   "weight": 80,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "WerkstoffLoader.Djurleit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.Bornite",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.Wittichenit",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "Tetrahedrite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Ross128baRedZircon",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.RedZircon",
+   "min_y": 10,
+   "max_y": 80,
+   "weight": 40,
+   "density": 3,
+   "size": 24,
+   "primary": {
+    "material": "WerkstoffLoader.Fayalit",
+    "gt": false
+   },
+   "secondary": {
+    "material": "WerkstoffLoader.FuchsitAL",
+    "gt": false
+   },
+   "between": {
+    "material": "WerkstoffLoader.RedZircon",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "WerkstoffLoader.FuchsitCR",
+    "gt": false
+   }
+  },
+  {
+   "id": "Fluorspar",
+   "enabled": true,
+   "dims": [
+    "Ross128ba"
+   ],
+   "height_overrides": {},
+   "stone_categories": [
+    "Stone"
+   ],
+   "name": "ore.mix.ross128ba.Fluorspar",
+   "min_y": 10,
+   "max_y": 80,
+   "weight": 35,
+   "density": 4,
+   "size": 8,
+   "primary": {
+    "material": "Galena",
+    "gt": true
+   },
+   "secondary": {
+    "material": "Sphalerite",
+    "gt": true
+   },
+   "between": {
+    "material": "WerkstoffLoader.Fluorspar",
+    "gt": false
+   },
+   "sporadic": {
+    "material": "Barite",
+    "gt": true
+   }
+  }
+ ],
+ "small_ores": [
+  {
+   "id": "Copper",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "Phobos",
+    "Proteus",
+    "Triton",
+    "Nether",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.copper",
+   "min_y": 60,
+   "max_y": 180,
+   "amount": 32,
+   "ore": {
+    "material": "Copper",
+    "gt": true
+   }
+  },
+  {
+   "id": "Tin",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Mars",
+    "Deimos",
+    "Ganymede",
+    "Proteus",
+    "Titan",
+    "EndAsteroids",
+    "Nether",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.tin",
+   "min_y": 80,
+   "max_y": 220,
+   "amount": 32,
+   "ore": {
+    "material": "Tin",
+    "gt": true
+   }
+  },
+  {
+   "id": "Bismuth",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "Callisto",
+    "Ceres",
+    "Io",
+    "MakeMake",
+    "Mercury",
+    "Proteus",
+    "VegaB",
+    "Nether"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.bismuth",
+   "min_y": 80,
+   "max_y": 120,
+   "amount": 8,
+   "ore": {
+    "material": "Bismuth",
+    "gt": true
+   }
+  },
+  {
+   "id": "Coal",
+   "enabled": true,
+   "dims": [
+    "Overworld"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.coal",
+   "min_y": 120,
+   "max_y": 250,
+   "amount": 24,
+   "ore": {
+    "material": "Coal",
+    "gt": true
+   }
+  },
+  {
+   "id": "Iron",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Mars",
+    "BarnardE",
+    "BarnardF",
+    "Callisto",
+    "Enceladus",
+    "Ganymede",
+    "Haumea",
+    "Io",
+    "KuiperBelt",
+    "Miranda",
+    "Phobos",
+    "Titan",
+    "Triton",
+    "Nether",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.iron",
+   "min_y": 40,
+   "max_y": 100,
+   "amount": 16,
+   "ore": {
+    "material": "Iron",
+    "gt": true
+   }
+  },
+  {
+   "id": "Lead",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Mars",
+    "Ceres",
+    "Deimos",
+    "Ganymede",
+    "KuiperBelt",
+    "MakeMake",
+    "Mercury",
+    "Oberon",
+    "Pluto",
+    "Triton",
+    "VegaB",
+    "Venus",
+    "EndAsteroids",
+    "Nether",
+    "The End",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.lead",
+   "min_y": 40,
+   "max_y": 180,
+   "amount": 16,
+   "ore": {
+    "material": "Lead",
+    "gt": true
+   }
+  },
+  {
+   "id": "Zinc",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "BarnardE",
+    "Enceladus",
+    "Ganymede",
+    "Haumea",
+    "Io",
+    "Mercury",
+    "Proteus",
+    "Titan",
+    "EndAsteroids",
+    "Nether",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.zinc",
+   "min_y": 80,
+   "max_y": 210,
+   "amount": 24,
+   "ore": {
+    "material": "Zinc",
+    "gt": true
+   }
+  },
+  {
+   "id": "Gold",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Mars",
+    "BarnardF",
+    "Callisto",
+    "Ceres",
+    "KuiperBelt",
+    "Miranda",
+    "Phobos",
+    "Pluto",
+    "Venus",
+    "EndAsteroids",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.gold",
+   "min_y": 20,
+   "max_y": 60,
+   "amount": 8,
+   "ore": {
+    "material": "Gold",
+    "gt": true
+   }
+  },
+  {
+   "id": "Silver",
+   "enabled": true,
+   "dims": [
+    "Enceladus",
+    "Io",
+    "Oberon",
+    "Pluto",
+    "Proteus",
+    "Titan",
+    "Triton",
+    "VegaB",
+    "EndAsteroids",
+    "Nether",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.silver",
+   "min_y": 20,
+   "max_y": 60,
+   "amount": 20,
+   "ore": {
+    "material": "Silver",
+    "gt": true
+   }
+  },
+  {
+   "id": "Nickel",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Asteroids",
+    "Mars",
+    "BarnardE",
+    "BarnardF",
+    "Ceres",
+    "Deimos",
+    "KuiperBelt",
+    "MakeMake",
+    "Mercury",
+    "Pluto",
+    "Venus",
+    "EndAsteroids",
+    "Overworld",
+    "The End"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.nickel",
+   "min_y": 80,
+   "max_y": 150,
+   "amount": 8,
+   "ore": {
+    "material": "Nickel",
+    "gt": true
+   }
+  },
+  {
+   "id": "Lapis",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Enceladus",
+    "Ganymede",
+    "Io",
+    "Oberon",
+    "Phobos",
+    "TcetiE",
+    "Overworld"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.lapis",
+   "min_y": 10,
+   "max_y": 50,
+   "amount": 4,
+   "ore": {
+    "material": "Lapis",
+    "gt": true
+   }
+  },
+  {
+   "id": "Diamond",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Callisto",
+    "Ceres",
+    "Deimos",
+    "KuiperBelt",
+    "Oberon",
+    "Titan",
+    "Triton",
+    "VegaB",
+    "Venus",
+    "Overworld"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.diamond",
+   "min_y": 5,
+   "max_y": 15,
+   "amount": 2,
+   "ore": {
+    "material": "Diamond",
+    "gt": true
+   }
+  },
+  {
+   "id": "Emerald",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.emerald",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Emerald",
+    "gt": true
+   }
+  },
+  {
+   "id": "Ruby",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.ruby",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Ruby",
+    "gt": true
+   }
+  },
+  {
+   "id": "Sapphire",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.sapphire",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Sapphire",
+    "gt": true
+   }
+  },
+  {
+   "id": "Greensapphire",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.greensapphire",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "GreenSapphire",
+    "gt": true
+   }
+  },
+  {
+   "id": "Olivine",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "MehenBelt",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.olivine",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Olivine",
+    "gt": true
+   }
+  },
+  {
+   "id": "Topaz",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.topaz",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Topaz",
+    "gt": true
+   }
+  },
+  {
+   "id": "Tanzanite",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.tanzanite",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Tanzanite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Amethyst",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.amethyst",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Amethyst",
+    "gt": true
+   }
+  },
+  {
+   "id": "Opal",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.opal",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Opal",
+    "gt": true
+   }
+  },
+  {
+   "id": "Jasper",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.jasper",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Jasper",
+    "gt": true
+   }
+  },
+  {
+   "id": "Bluetopaz",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.bluetopaz",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "BlueTopaz",
+    "gt": true
+   }
+  },
+  {
+   "id": "Amber",
+   "enabled": true,
+   "dims": [
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.amber",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Amber",
+    "gt": true
+   }
+  },
+  {
+   "id": "Foolsruby",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.foolsruby",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Spinel",
+    "gt": true
+   }
+  },
+  {
+   "id": "Garnetred",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.garnetred",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "GarnetRed",
+    "gt": true
+   }
+  },
+  {
+   "id": "Garnetyellow",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.garnetyellow",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "GarnetYellow",
+    "gt": true
+   }
+  },
+  {
+   "id": "Redstone",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "Ganymede",
+    "Io",
+    "Mercury",
+    "Proteus",
+    "Titan",
+    "Nether",
+    "Overworld"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.redstone",
+   "min_y": 5,
+   "max_y": 25,
+   "amount": 8,
+   "ore": {
+    "material": "Redstone",
+    "gt": true
+   }
+  },
+  {
+   "id": "Netherquartz",
+   "enabled": true,
+   "dims": [
+    "Nether"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.netherquartz",
+   "min_y": 30,
+   "max_y": 120,
+   "amount": 64,
+   "ore": {
+    "material": "NetherQuartz",
+    "gt": true
+   }
+  },
+  {
+   "id": "Saltpeter",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "Deimos",
+    "Enceladus",
+    "Ganymede",
+    "Io",
+    "Proteus",
+    "Venus",
+    "Nether",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.saltpeter",
+   "min_y": 10,
+   "max_y": 60,
+   "amount": 8,
+   "ore": {
+    "material": "Saltpeter",
+    "gt": true
+   }
+  },
+  {
+   "id": "Sulfur",
+   "enabled": true,
+   "dims": [
+    "Nether"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.sulfur",
+   "min_y": 5,
+   "max_y": 60,
+   "amount": 40,
+   "ore": {
+    "material": "Sulfur",
+    "gt": true
+   }
+  },
+  {
+   "id": "Titanium",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Asteroids",
+    "Mars",
+    "BarnardE",
+    "BarnardF",
+    "Callisto",
+    "Ceres",
+    "Deimos",
+    "Enceladus",
+    "Ganymede",
+    "Haumea",
+    "Io",
+    "KuiperBelt",
+    "MakeMake",
+    "Mercury",
+    "Miranda",
+    "Oberon",
+    "Phobos",
+    "Pluto",
+    "Proteus",
+    "Titan",
+    "Triton",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.titanium",
+   "min_y": 10,
+   "max_y": 180,
+   "amount": 32,
+   "ore": {
+    "material": "Titanium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Tungsten",
+   "enabled": true,
+   "dims": [
+    "Io",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.tungsten",
+   "min_y": 10,
+   "max_y": 120,
+   "amount": 16,
+   "ore": {
+    "material": "Tungsten",
+    "gt": true
+   }
+  },
+  {
+   "id": "Meteoriciron",
+   "enabled": true,
+   "dims": [
+    "Moon",
+    "Mars",
+    "Deimos",
+    "Io",
+    "Phobos",
+    "Pluto",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.meteoriciron",
+   "min_y": 50,
+   "max_y": 70,
+   "amount": 8,
+   "ore": {
+    "material": "MeteoricIron",
+    "gt": true
+   }
+  },
+  {
+   "id": "Firestone",
+   "enabled": true,
+   "dims": [
+    "Io",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.firestone",
+   "min_y": 5,
+   "max_y": 15,
+   "amount": 2,
+   "ore": {
+    "material": "Firestone",
+    "gt": true
+   }
+  },
+  {
+   "id": "Neutronium",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "BarnardE",
+    "BarnardF",
+    "Enceladus",
+    "Haumea",
+    "KuiperBelt",
+    "MakeMake",
+    "Oberon",
+    "Pluto",
+    "Proteus",
+    "TcetiE",
+    "Titan",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.neutronium",
+   "min_y": 5,
+   "max_y": 15,
+   "amount": 8,
+   "ore": {
+    "material": "Neutronium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Chromite",
+   "enabled": true,
+   "dims": [
+    "MehenBelt",
+    "Asteroids",
+    "Mars",
+    "Callisto",
+    "Ceres",
+    "Deimos",
+    "Enceladus",
+    "Ganymede",
+    "Haumea",
+    "Io",
+    "KuiperBelt",
+    "MakeMake",
+    "Mercury",
+    "Oberon",
+    "Phobos",
+    "Pluto",
+    "Proteus",
+    "Titan",
+    "Triton",
+    "VegaB",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.chromite",
+   "min_y": 20,
+   "max_y": 40,
+   "amount": 8,
+   "ore": {
+    "material": "Chromite",
+    "gt": true
+   }
+  },
+  {
+   "id": "Tungstate",
+   "enabled": true,
+   "dims": [
+    "Asteroids",
+    "Mars",
+    "Callisto",
+    "Ceres",
+    "Deimos",
+    "Enceladus",
+    "Ganymede",
+    "Io",
+    "KuiperBelt",
+    "Mercury",
+    "Miranda",
+    "Oberon",
+    "Phobos",
+    "Pluto",
+    "Proteus",
+    "Titan",
+    "Triton",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.tungstate",
+   "min_y": 20,
+   "max_y": 40,
+   "amount": 8,
+   "ore": {
+    "material": "Tungstate",
+    "gt": true
+   }
+  },
+  {
+   "id": "Naquadah",
+   "enabled": true,
+   "dims": [
+    "BarnardE",
+    "BarnardF",
+    "Ceres",
+    "Enceladus",
+    "Io",
+    "KuiperBelt",
+    "Mercury",
+    "Pluto",
+    "Proteus",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.naquadah",
+   "min_y": 5,
+   "max_y": 25,
+   "amount": 8,
+   "ore": {
+    "material": "Naquadah",
+    "gt": true
+   }
+  },
+  {
+   "id": "Quantium",
+   "enabled": true,
+   "dims": [
+    "Ceres",
+    "Haumea",
+    "Io",
+    "MakeMake",
+    "Pluto",
+    "Titan"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.quantium",
+   "min_y": 5,
+   "max_y": 25,
+   "amount": 6,
+   "ore": {
+    "material": "Quantium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Mythril",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Callisto",
+    "MakeMake",
+    "Miranda",
+    "Proteus",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.mythril",
+   "min_y": 5,
+   "max_y": 25,
+   "amount": 6,
+   "ore": {
+    "material": "Mytryl",
+    "gt": true
+   }
+  },
+  {
+   "id": "Ledox",
+   "enabled": true,
+   "dims": [
+    "Callisto",
+    "Enceladus",
+    "Haumea",
+    "Mercury",
+    "Oberon",
+    "Pluto"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.ledox",
+   "min_y": 40,
+   "max_y": 60,
+   "amount": 4,
+   "ore": {
+    "material": "Ledox",
+    "gt": true
+   }
+  },
+  {
+   "id": "Oriharukon",
+   "enabled": true,
+   "dims": [
+    "Mars",
+    "Ceres",
+    "Haumea",
+    "MakeMake",
+    "Mercury",
+    "Titan",
+    "Triton"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.oriharukon",
+   "min_y": 20,
+   "max_y": 40,
+   "amount": 6,
+   "ore": {
+    "material": "Oriharukon",
+    "gt": true
+   }
+  },
+  {
+   "id": "Draconium",
+   "enabled": true,
+   "dims": [
+    "Seth",
+    "Deimos",
+    "Ganymede",
+    "Haumea",
+    "MakeMake",
+    "Oberon",
+    "Phobos",
+    "Pluto",
+    "Venus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.draconium",
+   "min_y": 5,
+   "max_y": 15,
+   "amount": 4,
+   "ore": {
+    "material": "Draconium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Awdraconium",
+   "enabled": true,
+   "dims": [
+    "Seth",
+    "BarnardE",
+    "BarnardF",
+    "TcetiE",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.awdraconium",
+   "min_y": 5,
+   "max_y": 15,
+   "amount": 2,
+   "ore": {
+    "material": "DraconiumAwakened",
+    "gt": true
+   }
+  },
+  {
+   "id": "Desh",
+   "enabled": true,
+   "dims": [
+    "Callisto",
+    "Deimos",
+    "Haumea",
+    "MakeMake",
+    "Mercury",
+    "Miranda",
+    "Phobos",
+    "Proteus",
+    "Triton"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.desh",
+   "min_y": 10,
+   "max_y": 30,
+   "amount": 6,
+   "ore": {
+    "material": "Desh",
+    "gt": true
+   }
+  },
+  {
+   "id": "Blackplutonium",
+   "enabled": true,
+   "dims": [
+    "BarnardE",
+    "BarnardF",
+    "Haumea",
+    "MakeMake",
+    "Pluto",
+    "Triton",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.blackplutonium",
+   "min_y": 25,
+   "max_y": 45,
+   "amount": 6,
+   "ore": {
+    "material": "BlackPlutonium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Infinitycatalyst",
+   "enabled": true,
+   "dims": [
+    "Anubis",
+    "VegaB"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.infinitycatalyst",
+   "min_y": 40,
+   "max_y": 80,
+   "amount": 6,
+   "ore": {
+    "material": "InfinityCatalyst",
+    "gt": true
+   }
+  },
+  {
+   "id": "Infinity",
+   "enabled": false,
+   "dims": [],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.infinity",
+   "min_y": 2,
+   "max_y": 40,
+   "amount": 2,
+   "ore": {
+    "material": "Infinity",
+    "gt": true
+   }
+  },
+  {
+   "id": "Bedrockium",
+   "enabled": true,
+   "dims": [
+    "BarnardF"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.bedrockium",
+   "min_y": 5,
+   "max_y": 25,
+   "amount": 6,
+   "ore": {
+    "material": "Bedrockium",
+    "gt": true
+   }
+  },
+  {
+   "id": "Realgar",
+   "enabled": true,
+   "dims": [
+    "BarnardF",
+    "Nether"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.realgar",
+   "min_y": 15,
+   "max_y": 85,
+   "amount": 32,
+   "ore": {
+    "material": "Realgar",
+    "gt": true
+   }
+  },
+  {
+   "id": "Certusquartz",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Nether"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.certusquartz",
+   "min_y": 5,
+   "max_y": 115,
+   "amount": 16,
+   "ore": {
+    "material": "CertusQuartz",
+    "gt": true
+   }
+  },
+  {
+   "id": "Jade",
+   "enabled": true,
+   "dims": [
+    "Horus",
+    "Twilight Forest"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.jade",
+   "min_y": 5,
+   "max_y": 35,
+   "amount": 2,
+   "ore": {
+    "material": "Jade",
+    "gt": true
+   }
+  },
+  {
+   "id": "Deepiron",
+   "enabled": true,
+   "dims": [
+    "Mercury"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.deepiron",
+   "min_y": 5,
+   "max_y": 40,
+   "amount": 8,
+   "ore": {
+    "material": "DeepIron",
+    "gt": true
+   }
+  },
+  {
+   "id": "Chargedcertus",
+   "enabled": true,
+   "dims": [
+    "Horus"
+   ],
+   "height_overrides": {},
+   "stone_categories": null,
+   "name": "ore.small.chargedcertus",
+   "min_y": 5,
+   "max_y": 115,
+   "amount": 4,
+   "ore": {
+    "material": "CertusQuartzCharged",
+    "gt": true
+   }
+  }
+ ]
+}
