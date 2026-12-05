@@ -1,6 +1,6 @@
 # Parity audit: GregTech 5 Unofficial for Sunrise
 
-Audited 2026-12-05 against GT5-Unofficial (GTNewHorizons/GT5-Unofficial at b1aee6fa1af8a483d02e84e1598cc5fe74faa0ba).
+Audited 2026-12-05 (rows 83, 84 and 86 updated the same day) against GT5-Unofficial (GTNewHorizons/GT5-Unofficial at b1aee6fa1af8a483d02e84e1598cc5fe74faa0ba).
 
 GT5u has thousands of items and hundreds of machines, so rows are grouped: one row per system, per machine kind or
 tier, and one row per sub-mod merged into GT5u (GT++, BartWorks and the rest). The status is based on the code and on
@@ -104,10 +104,10 @@ written spec.
 | 81 | Rubber tree, leaves and sapling, and their world generation | Untested | Placement fix (26.3 `substrate_overworld` tag) built but not retested |
 | 82 | Treetap and sticky resin | Same | Wet spot → 3 resin, spot dries, treetap worn |
 | **Engine limits met** ||||
-| 83 | Mod fluids in world-generation fluid tags | Engine-blocked | [sunrise#7373](https://github.com/sunrise-org/sunrise/issues/7373): worldgen only knows vanilla fluids; our `c:creosote` entries are optional until it lands |
-| 84 | World seed and dimension inside a feature | Engine-blocked | [sunrise#7442](https://github.com/sunrise-org/sunrise/issues/7442): seed cached at level load, one feature per dimension |
+| 83 | Mod fluids in world-generation fluid tags | Differs | [sunrise#7373](https://github.com/sunrise-org/sunrise/issues/7373) is fixed in Sunrise Dev 814d486; the rebase onto it (not yet published) makes the `c:creosote` entries required again. The published source still pins 54595dff31 |
+| 84 | World seed and dimension inside a feature | Differs | [sunrise#7442](https://github.com/sunrise-org/sunrise/issues/7442) is fixed in Sunrise Dev 814d486; the rebase reads the live seed and dimension instead of the level-load cache. The published source still pins 54595dff31 |
 | 85 | Content file count per package (GT-sized content) | Differs | 65,536 files per package; this mod is at about 49,600 and will split into several packages |
-| 86 | First start after installing (content cache) | Engine-blocked | [sunrise#7144](https://github.com/sunrise-org/sunrise/issues/7144): 20-78 s on Windows until the fix ships |
+| 86 | First start after installing (content cache) | Differs | [sunrise#7144](https://github.com/sunrise-org/sunrise/issues/7144) is fixed in Sunrise Dev 814d486 (under 1 s instead of 20-78 s on Windows); the published source still pins 54595dff31 |
 | 87 | Memory with many data-pack recipes | Engine-blocked | [sunrise#7204](https://github.com/sunrise-org/sunrise/issues/7204): GT machine recipes avoid it by using their own recipe maps |
 | 88 | Registration errors caught before the game starts | Engine-blocked | [sunrise#7284](https://github.com/sunrise-org/sunrise/issues/7284) |
 | 89 | Item IDs and save compatibility with 1.7.10 worlds | Differs | New Sunrise ids; 1.7.10 worlds can't be loaded |
@@ -117,7 +117,7 @@ written spec.
 | Status | Rows |
 |---|---|
 | Same | 13 |
-| Differs | 15 |
+| Differs | 18 |
 | Missing | 43 |
 | Untested | 13 |
-| Engine-blocked | 5 |
+| Engine-blocked | 2 |
