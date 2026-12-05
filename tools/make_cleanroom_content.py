@@ -236,7 +236,7 @@ merge_tag(NS, "item", "fuel_coke", [g("coal_coke")])  # GT5u's fuelCoke (the bro
 # loader binds fluid tags against vanilla's five fluids only (sunrise-world generator/data.rs load_fluid_tags), and a
 # required entry it can't find drops the whole tag there with a warning. Gameplay tags bind against the real registry.
 write(os.path.join(HERE, "data", "c", "tags", "fluid", "creosote.json"),
-      {"replace": False, "values": [{"id": g(n), "required": False} for n in ("creosote", "flowing_creosote")]})
+      {"replace": False, "values": [g("creosote"), g("flowing_creosote")]})
 
 # ---- Recipes the specs list that a vanilla workstation makes (26.3 format).
 R = os.path.join(D, "recipe")

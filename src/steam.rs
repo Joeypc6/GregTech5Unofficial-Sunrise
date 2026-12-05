@@ -40,8 +40,8 @@ pub static KEYS: OnceLock<Keys> = OnceLock::new();
 pub fn register(r: &mut dyn Registrar) {
     let _ = KEYS.set(Keys { steam: r.declare_fluid("steam") /* a tank-only fluid: declared here, its look in data/gregtech/sunrise/fluid/steam.json */, water: r.fluid_key("minecraft:water"), lava: r.fluid_key("minecraft:lava") });
     if let Ok(k) = r.register_attachment_type(AttachmentDescriptor::new("gregtech:pollution", || 0i32).serialize(AttachmentCodec {
-        encode: |n| Ok([(JavaString::from("Pollution"), Tag::Int(*n))].into()),
-        decode: |saved| match saved.get(&JavaString::from("Pollution")) {
+        encode: |n, _| Ok(Some([(JavaString::from("Pollution"), Tag::Int(*n))].into())),
+        decode: |saved, _| match saved.get(&JavaString::from("Pollution")) {
             Some(Tag::Int(n)) => Ok(*n),
             _ => Err(AttachmentError::Decode),
         },

@@ -252,13 +252,6 @@ impl Hooks for Mod {
         Flow::Continue
     }
 
-    /// The world seed for the ore generator (a feature context has none), before the level's spawn chunks generate.
-    fn level_load(&self, host: &mut dyn ServerHost, event: &mut LevelLoadEvent<'_>) {
-        if let Some(seed) = host.level(event.dimension).and_then(|l| l.seed(&*host)) {
-            ores::note_seed(seed);
-        }
-    }
-
     /// GTBlockOre's material colour on the ore layer.
     fn register_block_tint_sources(&self, _context: &RegistrationContext, event: &mut RegisterBlockTintSourcesEvent<'_>) {
         ores::tint_sources(event);

@@ -4,9 +4,9 @@
 //! The tables (`ores_gen.rs`: stones, ore materials and their blocks, the vein list, the small ore list) are written by
 //! `tools/make_gt5u_ores.py` from `gen/veins.json` (`tools/extract_gt5u_veins.py`: OreMixes + SmallOres).
 //!
-//! Generation is the feature type `gregtech:gt_ores` (one configured feature per dimension, `"dimension"` = GT's
-//! dimension id 0 / -1 / 1), placed once per chunk in the last decoration step: GTWorldgenerator.WorldGenContainer.run
-//! for that chunk. Server side, only while a chunk decorates; nothing per tick.
+//! The `gregtech:gt_ores` feature reads the live seed and dimension. Its existing placements run once per chunk
+//! in the last decoration step, like GTWorldgenerator.WorldGenContainer.run. The configured GT dimension id
+//! remains a fallback for custom dimensions using those placements.
 //!
 //! - Small ores first (`GregTechAPI.sWorldgenList`), from GT's per-chunk XSTR (`abs(random.nextInt()) + 1`).
 //! - Then every vein seed (an "ore chunk": `floorMod(c, 3) == 1` on both axes, GT's EQUAL_SPACING pattern of new
@@ -26,7 +26,6 @@
 use crate::ores_gen::{MATS, SMALL_ORES, STONES, VEINS};
 use mod_api::*;
 use std::collections::HashMap;
-use std::sync::atomic::{AtomicBool, AtomicI64, Ordering};
 use std::sync::{Mutex, OnceLock};
 
 // ---- Tables (ores_gen.rs).
@@ -301,16 +300,6 @@ pub fn clear() {
     if let Ok(mut c) = cache().lock() {
         c.clear();
     }
-}
-
-// ---- The world seed (a feature context has none): stored when a level loads, before its spawn chunks generate.
-
-static WORLD_SEED: AtomicI64 = AtomicI64::new(0);
-static SEED_KNOWN: AtomicBool = AtomicBool::new(false);
-
-pub fn note_seed(seed: i64) {
-    WORLD_SEED.store(seed, Ordering::Relaxed);
-    SEED_KNOWN.store(true, Ordering::Relaxed);
 }
 
 // ---- Keys.
@@ -647,20 +636,20 @@ struct GtOres;
 impl FeatureType for GtOres {
     fn place(&self, cx: &mut dyn FeatureContext, origin: [i32; 3]) -> Result<bool, FeatureError> {
         let Some(keys) = KEYS.get() else { return Ok(false) };
-        let dim = match cx.config().get("dimension") {
-            Some(DatapackValue::Int(v)) => Dim::from_gt_id(*v),
-            _ => Some(Dim::Overworld),
-        };
+        let dim = cx.dimension().and_then(Dim::from_level).or_else(|| {
+            // A datapack can use the existing placements in custom dimensions.
+            match cx.config().get("dimension") {
+                Some(DatapackValue::Int(v)) => Dim::from_gt_id(*v),
+                _ => Some(Dim::Overworld),
+            }
+        });
         let Some(dim) = dim else { return Ok(false) };
         let (mx, mz) = (origin[0] >> 4, origin[2] >> 4);
         // DimensionDef.getEffectiveDefForChunk: outside the End's main island it is EndAsteroids, which makes no veins.
         if dim == Dim::End && mx * mx + mz * mz > 16 * 16 {
             return Ok(false);
         }
-        let world_seed = WORLD_SEED.load(Ordering::Relaxed);
-        if !SEED_KNOWN.load(Ordering::Relaxed) {
-            return Ok(false);
-        }
+        let Some(world_seed) = cx.seed() else { return Ok(false) };
         let first = cx.random().next_int();
         let mut rng = Xstr::new(i64::from(first.wrapping_abs().wrapping_add(1)));
         let mut world = Ctx { cx, states: HashMap::new() };

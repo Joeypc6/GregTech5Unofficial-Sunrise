@@ -88,8 +88,8 @@ impl Component for LongComponent {
 
 /// Our component types (`Hooks::component_types`).
 pub fn component_types(event: &mut ComponentTypesEvent<'_>) {
-    event.register(TOOL_DAMAGE.0.to_owned());
-    event.register(TOOL_MAX_DAMAGE.0.to_owned());
+    event.register(TOOL_DAMAGE.0.into());
+    event.register(TOOL_MAX_DAMAGE.0.into());
 }
 
 /// getToolDamage. A stack from before the long component kept GT's damage as its vanilla damage.
